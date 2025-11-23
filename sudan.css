@@ -1,0 +1,57 @@
+body{
+    background-image: url('./bg3.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+h1{
+    color:#f4f4f4;
+    text-align:center;
+    font-weight:900;
+}
+p{
+    color:#f4f4f4;
+    max-width:60ch;
+    font-size:20px;
+    font-weight: bold;
+    text-align: center;
+    margin-left:290px;
+}
+
+.org-button {
+    background-color: #d32f2f;
+    color: #000000;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+
+.home-button {
+    background-color: #333;
+    color: #000000;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    display: block;
+    margin: 10px 0 10px 20px;
+}
+
+a {
+    display: block;
+    text-align: center;
+    margin: 10px auto;
+    color: #000000;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 8px 16px;
+    background-color: rgba(255,255,255,0.8);
+    border-radius: 5px;
+    width: 200px;
+}
